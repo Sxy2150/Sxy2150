@@ -1,36 +1,66 @@
-# Sxy2150
+<div align="center">
 
-西安电子科技大学 电子信息工程专业在读（2028届），目前聚焦嵌入式软件开发与数字信号处理的片上实现，计划申请 2027 年暑期嵌入式软件实习岗位。
+# Hi, I'm Sxy2150
 
-## 技能栈
+**Embedded Software & Digital Signal Processing · Xidian University (Class of 2028)**
+
+[![DSPForge Live Demo](https://img.shields.io/badge/Live_Demo-DSPForge-22d3ee?style=flat-square&logo=githubpages&logoColor=white)](https://sxy2150.github.io/DSPForge/)
+[![GitHub](https://img.shields.io/badge/GitHub-Sxy2150-181717?style=flat-square&logo=github)](https://github.com/Sxy2150)
+[![Location](https://img.shields.io/badge/Location-Xi'an,_China-334155?style=flat-square)]()
+
+</div>
+
+---
+
+西安电子科技大学 电子信息工程专业在读（2028 届），专注于**嵌入式软件开发**、**数字信号处理（DSP）片上实现**与**硬件调试上位机工具链**，计划申请 2027 年暑期嵌入式软件实习岗位。
+
+## Featured Projects
+
+### [DSPForge](https://github.com/Sxy2150/DSPForge) · [Live Demo ↗](https://sxy2150.github.io/DSPForge/)
+> Browser-native Oscilloscope, Real-time FFT Spectrum Analyzer & Production Filter Code Generator.
+
+<p align="center">
+  <a href="https://sxy2150.github.io/DSPForge/">
+    <img src="https://raw.githubusercontent.com/Sxy2150/DSPForge/main/docs/assets/demo.gif" alt="DSPForge Live Demo" width="88%" />
+  </a>
+</p>
+
+- **零安装浏览器端示波器**：基于 Canvas2D Min-Max 像素列降采样与 Web Worker 异步计算，百万点缩放 60FPS 不丢毛刺，支持双游标测量（$\Delta t$、$1/\Delta t$、$\Delta f$）与校准级 Radix-2 FFT。
+- **工程级滤波器设计 & 一键导出代码**：支持窗函数法 FIR 与双线性变换 Butterworth SOS IIR，一键导出可直接编译运行的 **STM32 ARM CMSIS-DSP**（自动处理 `arm_biquad_cascade_df2T_f32` 反号规范）、**纯 C99**、**Python (`scipy.signal`)** 和 **MATLAB** 代码。
+- **硬件串口直连**：基于 WebSerial 直连 STM32 / ESP32 / Arduino，原生兼容 VOFA+ FireWater（CSV）与 JustFloat（二进制 `float32`）协议。
+- **Tech Stack**：`TypeScript` · `React` · `Canvas2D` · `Web Worker` · `WebSerial` · `CMSIS-DSP` · `Vitest`
+
+---
+
+### STM32 信号采集与频谱分析终端 *(In Progress)*
+- 基于 STM32（Cortex-M4/M7）的片上信号采集与实时频谱分析下位机，与 **DSPForge** 组成完整“下位机采集 + 上位机分析与滤波器验证”闭环。
+- 采用 `TIM` 触发 `ADC + DMA` 双缓冲实现连续无丢点采集，片上运行 CMSIS-DSP 实时加窗 FFT，并结合 MATLAB / Python 与 DSPForge 完成频谱与滤波精度交叉校验。
+- **Tech Stack**：`C` · `STM32 HAL/LL` · `DMA` · `TIM` · `ADC` · `CMSIS-DSP` · `UART`
+
+---
+
+## Tech Stack
 
 | 领域 | 技术与工具 |
 | :--- | :--- |
-| **编程语言** | C（主力）、C++（基础）、Python、MATLAB |
-| **嵌入式平台** | STM32（Cortex-M4/M7，HAL/LL 库及部分寄存器开发）、FreeRTOS（[选填：学习中/已用于项目]） |
-| **常用外设与总线** | ADC、DMA、TIM、UART、SPI、I2C、[选填：CAN / FSMC / USB] |
-| **信号处理与仿真** | FIR/IIR 滤波器设计、FFT 频谱分析、CMSIS-DSP、MATLAB 离线建模与定点/浮点验证 |
-| **开发与调试工具** | STM32CubeMX、Keil MDK / STM32CubeIDE / CMake + ARM-GCC、Git、ST-Link/J-Link、示波器、逻辑分析仪 |
+| **编程语言** | C（主力）、TypeScript、Python、MATLAB、C++ |
+| **嵌入式平台** | STM32（Cortex-M4 / M7，HAL / LL 库及底层寄存器配置）、FreeRTOS |
+| **外设与通信协议** | ADC、DMA、TIM、UART、SPI、I2C、WebSerial（FireWater / JustFloat） |
+| **数字信号处理** | FFT 频谱分析、FIR 窗函数法、Butterworth SOS IIR、ARM CMSIS-DSP、MATLAB 建模校验 |
+| **工具链与仪器** | STM32CubeMX、STM32CubeIDE / Keil MDK / ARM-GCC、Git / GitHub Actions、示波器、逻辑分析仪 |
 
-## 正在做的项目
+---
 
-- **[stm32-signal-spectrum-terminal](https://github.com/Sxy2150/stm32-signal-spectrum-terminal)** — `进行中`  
-  基于 STM32 的信号采集与频谱分析终端。采用 TIM 触发 ADC + DMA 双缓冲实现连续无丢点采集，片上运行 CMSIS-DSP 实时 FFT 与加窗处理，并通过 MATLAB/Python 脚本完成采样与频谱精度闭环校验。
-  - 技术栈：`STM32` `C` `DMA` `CMSIS-DSP` `MATLAB` `Python`
+## Current Focus
 
-- **[project-name-2](https://github.com/Sxy2150/project-name-2)** — `计划中 / 可替换为课程设计或竞赛项目`  
-  [一句话说明项目核心功能、所解决的问题以及用到的硬件或协议，如：基于 FreeRTOS 的多传感器采集与串口/CAN 通信节点。]
-  - 技术栈：`C` `STM32` `[协议/外设占位]`
+- **STM32 片上信号链路优化**：DMA 双缓冲、内存对齐、Cache 一致性与实时滤波流水线
+- **嵌入式调试工具链**：持续迭代 DSPForge（v0.2 计划：2D STFT 语谱瀑布图、Z 平面交互零极点、Rust/WASM DSP 内核）
+- **工程化与自动化测试**：用可复现的单元测试与脚本验证替代人工盲调
 
-## 近期关注方向
+---
 
-- STM32 片上信号采集链路优化（DMA 双缓冲、内存对齐、Cache 一致性）
-- RTOS 任务调度、中断响应延迟测量与基础驱动分层设计
-- 结合示波器与脚本工具建立可复现的嵌入式测试流程
+<div align="center">
 
-## 联系方式
+📍 Xi'an, China · Open to **2027 Summer Embedded Software Internships**
 
-- Email: `[your_name@example.com]`
-- GitHub: `https://github.com/Sxy2150`
-- Blog / Notes: `[可选：个人博客或技术笔记链接，无则删除此行]`
-- Location: 西安, 中国
+</div>
