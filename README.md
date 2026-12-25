@@ -16,8 +16,8 @@
 
 ## Featured Projects
 
-### [DSPForge](https://github.com/Sxy2150/DSPForge) `v0.2.0` · [Live Demo ↗](https://sxy2150.github.io/DSPForge/)
-> Browser-native Bench Signal Generator, Oscilloscope, Real-time FFT, Analog & SPICE Circuit Simulator, and Filter Code Generator.
+### [DSPForge](https://github.com/Sxy2150/DSPForge) `v0.2.1` · [Live Demo ↗](https://sxy2150.github.io/DSPForge/)
+> Browser-native 100 MHz Bench Signal Generator, Triggered Oscilloscope, Real-time FFT, Analog & SPICE Circuit Simulator, and Filter Code Generator.
 
 <p align="center">
   <a href="https://sxy2150.github.io/DSPForge/">
@@ -25,10 +25,10 @@
   </a>
 </p>
 
-- **100 MHz 台式自定义信号源 + 60FPS 示波器**：支持多分量自由叠加（正弦/方波/三角/锯齿/脉冲/Sinc）、AM/FM/Chirp/Burst、安全自定义数学公式 $f(t)$、$50\ \Omega$/高阻切换；Min-Max 降采样与 Web Worker 异步计算支持百万点缩放、双游标（$\Delta t / \Delta f$）与校准级 Radix-2 FFT。
+- **100 MHz 台式自定义信号源 + 硬件级触发示波器**：支持多分量叠加（正弦/方波/三角/锯齿/脉冲/Sinc）、AM/FM/Chirp/Burst、安全自定义公式 $f(t)$；内置 **HF-Reject 零拷贝亚采样边沿触发**、防吉布斯智能 `Sin(x)/x` 与 DPO 包络渲染、二维横纵轴缩放平移、双游标（$\Delta t / \Delta f$）与校准级 Radix-2 FFT。
 - **模拟电路 & 自定义 SPICE 网表仿真**：内置 RC / RLC / Sallen-Key 参数化建模与实时 SVG 原理图；支持导入 `.cir/.sp/.net` SPICE 网表并在浏览器用 **预分解 LU 梯形法 MNA** 实时跑瞬态波形与复数频响。
 - **工程级滤波器设计与代码导出**：FIR / Butterworth SOS IIR 一键导出 **STM32 ARM CMSIS-DSP**（自动处理 `arm_biquad_cascade_df2T_f32` 反号规范）、**纯 C99**、**Python** 和 **MATLAB** 代码，并支持 WebSerial 直连 STM32（FireWater / JustFloat）。
-- **Tech Stack**：`TypeScript` · `React` · `Canvas2D` · `Web Worker` · `WebSerial` · `MNA / SPICE` · `CMSIS-DSP` · `Vitest`
+- **Tech Stack**：`TypeScript` · `React` · `Canvas2D` · `Web Worker` · `WebSerial` · `MNA / SPICE` · `CMSIS-DSP` · `Vitest (47 tests)`
 
 ---
 
