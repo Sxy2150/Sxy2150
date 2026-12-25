@@ -2,7 +2,7 @@
 
 # Hi, I'm Sxy2150
 
-**Embedded Software & Digital Signal Processing · Xidian University (Class of 2028)**
+**嵌入式软件开发 & 数字信号处理 · 西安电子科技大学（2028 届）**
 
 [![DSPForge Live Demo](https://img.shields.io/badge/Live_Demo-DSPForge-22d3ee?style=flat-square&logo=githubpages&logoColor=white)](https://sxy2150.github.io/DSPForge/)
 [![GitHub](https://img.shields.io/badge/GitHub-Sxy2150-181717?style=flat-square&logo=github)](https://github.com/Sxy2150)
